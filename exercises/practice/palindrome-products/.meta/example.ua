@@ -1,5 +1,5 @@
 IsPalindrome ← ≍⟜⇌°⋕
-Candidates   ← ≡[◡×°⊟]▽⊸(¬⧆)♭₂˙⊞(⨬(⊟|˜⊟)◡<)(⊂⊸⍜-⇡)
+Candidates   ← ⍉⊂⊸/×⍉ ⧅≤2 ⊂⊸⍜-⇡
 Palindromes  ← ▽⊸≡(IsPalindrome⊢) Candidates
 Extreme! ← (
   ⍤"invalid range"◡≥
